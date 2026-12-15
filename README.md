@@ -2,16 +2,22 @@
 
 Web app pembelajaran interaktif berbahasa Indonesia untuk topik **Divide and Conquer** dan **Decrease and Conquer** pada MCS101. Dibangun sebagai static site menggunakan HTML, CSS, dan JavaScript dalam satu file, tanpa backend atau database.
 
-## Fitur
-- Penjelasan ringkas konsep Divide and Conquer dan Decrease and Conquer.
-- Simulasi langkah demi langkah **Merge Sort** dengan kontrol maju/mundur.
-- Simulasi **Binary Search** pada daftar angka terurut.
-- Simulasi **Algoritma Euclid** untuk mencari FPB.
-- Simulasi **MinMax** untuk mencari nilai minimum dan maksimum.
-- Ringkasan konsep **Convex Hull**, **Closest Pair**, dan perpangkatan.
-- Kuis pilihan ganda dengan umpan balik langsung dan skor.
+## Fitur V2
+- Penjelasan konsep **Divide and Conquer** (divide, conquer, combine) dan **Decrease and Conquer** (decrease, conquer).
+- Simulasi langkah demi langkah **Merge Sort**, **MinMax**, **Convex Hull**, dan **Closest Pair**.
+- Simulasi **Binary Search** (decrease by a constant factor).
+- Simulasi **Algoritma Euclid / FPB** (decrease by a variable size).
+- Simulasi **Perpangkatan aⁿ** (decrease by a constant).
+- Simulasi optimasi konversi **desimal → oktal → biner** melalui pembagian berulang dengan 8.
+- Tabel perbandingan strategi, pola rekursi, dan kompleksitas waktu umum.
+- Studi kasus pengurutan nilai mahasiswa dan penyederhanaan pecahan.
+- Kuis pilihan ganda 12 soal dengan umpan balik dan skor.
 - Layout responsif untuk desktop dan perangkat mobile.
 
+### Catatan akurasi simulasi
+- Convex Hull menggunakan pembagian rekursif titik dan penghitungan hull gabungan untuk memperlihatkan ide divide-and-conquer. Modul menjelaskan proses merge melalui upper dan lower tangents; pencarian tangent eksplisit belum divisualisasikan.
+- Closest Pair memperlihatkan pembagian kiri/kanan, solusi lokal, dan pemeriksaan strip lintas batas. Implementasi ini ditujukan untuk pembelajaran, bukan benchmark performa.
+- Kompleksitas pada tabel adalah gambaran umum untuk varian algoritma yang dibahas; detail implementasi dapat memengaruhi kompleksitas aktual.
 ## Menjalankan secara lokal
 Tidak perlu instalasi dependency. Clone atau download repository, lalu buka `index.html` di browser.
 
