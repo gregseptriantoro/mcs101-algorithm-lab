@@ -18,6 +18,15 @@ Web app pembelajaran interaktif berbahasa Indonesia untuk topik **Divide and Con
 - Convex Hull menggunakan pembagian rekursif titik dan penghitungan hull gabungan untuk memperlihatkan ide divide-and-conquer. Modul menjelaskan proses merge melalui upper dan lower tangents; pencarian tangent eksplisit belum divisualisasikan.
 - Closest Pair memperlihatkan pembagian kiri/kanan, solusi lokal, dan pemeriksaan strip lintas batas. Implementasi ini ditujukan untuk pembelajaran, bukan benchmark performa.
 - Kompleksitas pada tabel adalah gambaran umum untuk varian algoritma yang dibahas; detail implementasi dapat memengaruhi kompleksitas aktual.
+### Campus Scenario Studio
+- **Sistem akademik:** urutkan nilai mahasiswa menggunakan Merge Sort.
+- **Perpustakaan:** cari kode buku pada katalog terurut menggunakan Binary Search.
+- **Dashboard akademik:** temukan nilai minimum dan maksimum menggunakan MinMax.
+- **Pemetaan fasilitas:** cari dua lokasi terdekat menggunakan konsep Closest Pair.
+- **Cakupan fasilitas:** ilustrasi batas area menggunakan Convex Hull.
+- **Administrasi:** sederhanakan rasio/pecahan menggunakan Algoritma Euclid.
+- Semua skenario menyediakan kontrol langkah sebelumnya/berikutnya, penjelasan proses, dan data contoh sintetis. Koordinat fasilitas bukan data survei kampus nyata.
+
 ## Menjalankan secara lokal
 Tidak perlu instalasi dependency. Clone atau download repository, lalu buka `index.html` di browser.
 
